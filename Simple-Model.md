@@ -13,12 +13,12 @@ The model is one of the simplest compartmental models, and many models are deriv
 
 ## Ordinary differential equations of the model
 
-Since the total population _N(t)_ was divided into Susceptible, Infectious and Recovered, we have that _N(t) _= _S(t) + I(t) + R(t)_ .
+Since the total population _N(t)_ was divided into Susceptible, Infectious and Recovered, we have that _N(t) _= $S(t) + I(t) + R(t)$ .
 The following system of equations is known as the classical Kermack McKendrick model.
                      
  ![image](https://user-images.githubusercontent.com/111941844/197264152-4d57b642-ccfb-484f-9b8f-1747c3ad1a39.png)
 
-where, $beta$ and $gamma$ are positive constants, representing the interaction rate of susceptible and infectious and the rate of individuals recovered from infection.
+where, $\beta$ and $\gamma$ are positive constants, representing the interaction rate of susceptible and infectious and the rate of individuals recovered from infection.
 
 
 
