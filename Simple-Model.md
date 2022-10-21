@@ -6,9 +6,9 @@ The model is one of the simplest compartmental models, and many models are deriv
 
 * **S** : The number of susceptible individuals. When a susceptible and an infectious individual come into "infectious contact," the susceptible individual contracts the disease and moves into the infectious compartment.
 
-* I** : The number of infectious individuals. These are individuals that have been infected and are capable of infecting susceptible individuals.
+* **I** : The number of infectious individuals. These are individuals that have been infected and are capable of infecting susceptible individuals.
 
-** **R** : For the number of removed (and immune) or deceased individuals. These are individuals who have been infected and have recovered from the disease and have entered the removed compartment or have died. The number of deaths is assumed to be negligible with respect to the total population. This compartment may also be referred to as "recovered" or "resistant".
+* **R** : For the number of removed (and immune) or deceased individuals. These are individuals who have been infected and have recovered from the disease and have entered the removed compartment or have died. The number of deaths is assumed to be negligible with respect to the total population. This compartment may also be referred to as "recovered" or "resistant".
 
 
 ## Ordinary differential equations of the model
