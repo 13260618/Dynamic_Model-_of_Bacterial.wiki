@@ -1,25 +1,24 @@
-# **El modelo SIR**
-\justifying
-Las ecuaciones diferenciales son una herramienta indispensable en la modelación de fenómenos y procesos biológicos, químicos y físicos. La modelación matemática nos permite establecer relaciones entre dichos fenómenos o procesos biológicos mediante variables y parámetros para poder estudiar sistemas complejos. En este caso nuestro interés de estudio serán los modelos epidemiológicos de las plagas en plantas. Pliego E. (2011)
+# The SIR model
+ 
+Differential equations are an indispensable tool in the modeling of biological, chemical and physical phenomena and processes. Mathematical modeling allows us to establish relationships between these biological phenomena or processes by means of variables and parameters in order to study complex systems. In this case our study interest will be the epidemiological models of plant pests. Pliego E. (2011)
+
+The model is one of the simplest compartmental models, and many models are derived from this basic form. The model consists of three compartments:
+
+* **S** : The number of susceptible individuals. When a susceptible and an infectious individual come into "infectious contact," the susceptible individual contracts the disease and moves into the infectious compartment.
+
+* I** : The number of infectious individuals. These are individuals that have been infected and are capable of infecting susceptible individuals.
+
+** **R** : For the number of removed (and immune) or deceased individuals. These are individuals who have been infected and have recovered from the disease and have entered the removed compartment or have died. The number of deaths is assumed to be negligible with respect to the total population. This compartment may also be referred to as "recovered" or "resistant".
 
 
-El modelo es uno de los modelos compartimentales más simples, y muchos modelos son derivados de esta forma básica. El modelo consta de tres compartimentos:
+## Ordinary differential equations of the model
 
-* **S** : El número de individuos susceptibles. Cuando un individuo susceptible y uno infeccioso entran en "contacto infeccioso", el individuo susceptible contrae la enfermedad y pasa al compartimento infeccioso.
-
-* **I** : El número de individuos infecciosos. Estos son individuos que han sido infectados y son capaces de infectar a individuos susceptibles.
-
-* **R** : Para el número de personas removidas (e inmunes) o fallecidas. Se trata de personas que han sido infectadas y se han recuperado de la enfermedad y han entrado en el compartimento extraído o han muerto. Se supone que el número de muertes es despreciable con respecto a la población total. Este compartimento también puede denominarse " recuperado " o " resistente ".
-
-
-## Ecuaciones diferenciales ordinarias del modelo
-
-Como la población total _N(t)_ se dividió en Susceptible, Infecciosos y Recuperados, tenemos que _N(t)  _= _S(t) + I(t)  + R(t)_ .
-El siguiente sistema de ecuaciones al cual se le conoce como modelo clásico de Kermack McKendrick.
+Since the total population _N(t)_ was divided into Susceptible, Infectious and Recovered, we have that _N(t) _= _S(t) + I(t) + R(t)_ .
+The following system of equations is known as the classical Kermack McKendrick model.
                      
  ![image](https://user-images.githubusercontent.com/111941844/197264152-4d57b642-ccfb-484f-9b8f-1747c3ad1a39.png)
 
-donde, $\beta$ y $\gamma$ son constantes positivas, que representan la tasa de interacción de susceptibles e infecciosos y la tasa de individuos recuperados de la infección.
+where, $beta$ and $gamma$ are positive constants, representing the interaction rate of susceptible and infectious and the rate of individuals recovered from infection.
 
 
 
