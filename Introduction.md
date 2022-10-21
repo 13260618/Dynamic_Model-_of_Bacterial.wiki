@@ -1,6 +1,5 @@
-Los modelos matemáticos brindan a la epidemiología una herramienta eficaz que permite disponer de comportamientos y proyecciones para el análisis, y tomar decisiones en el seguimiento y control de epidemias.
-La aplicación de las matemáticas a la epidemiología puede trazarse al menos hasta el año de 1760 cuando Daniel Bernoulli publicó un pequeño tratado sobre la epidemia de peste que en ese entonces se abatía sobre Europa.
-Velasco J. (2007)
+Mathematical models provide epidemiology with an effective tool that allows behavior and projections for analysis and decision making in the monitoring and control of epidemics.
+The application of mathematics to epidemiology can be traced back at least to 1760 when Daniel Bernoulli published a small treatise on the plague epidemic that was then raging in Europe. Velasco J. (2007)
 
 
 
