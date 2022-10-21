@@ -14,10 +14,10 @@ El modelo es uno de los modelos compartimentales más simples, y muchos modelos 
 
 ## Ecuaciones diferenciales ordinarias del modelo
 
-Como la población total N(t) se dividió en Susceptible, Infecciosos y Recuperados, tenemos que    N(t)  = S(t) + I(t)  + R(t) .
+Como la población total _N(t)_ se dividió en Susceptible, Infecciosos y Recuperados, tenemos que    N(t)  = _S(t) + I(t)  + R(t)_ .
 El siguiente sistema de ecuaciones al cual se le conoce como modelo clásico de Kermack McKendrick.
                      
-![image](https://user-images.githubusercontent.com/111941844/197264152-4d57b642-ccfb-484f-9b8f-1747c3ad1a39.png)
+> > > ![image](https://user-images.githubusercontent.com/111941844/197264152-4d57b642-ccfb-484f-9b8f-1747c3ad1a39.png)
 
 donde, $\beta$ y $\gamma$ son constantes positivas, que representan la tasa de interacción de susceptibles e infecciosos y la tasa de individuos recuperados de la infección.
 
